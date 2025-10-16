@@ -1,0 +1,20 @@
+.userTable {
+    width: 60%;
+    margin: 50% auto;
+    background-color: aqua;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 65);
+}
+.userTable table{
+    width: 100%;
+    margin-top: 30px;
+}
+
+.userTable table thead th {
+    background-color: darkcyan;
+}
+
+.actionbuttons button {
+    margin: 0 10px;
+}
